@@ -4,7 +4,7 @@
 <br> 
 
 - Currently developing multimodal ML pipelines for stroke outcome prediction at [Apollo Medical Technology](https://www.apollomit.com/) alongside completing a Master of Information Technology (AI) at [The University of Melbourne](https://www.unimelb.edu.au/).
-- After graduating with a B. Tech in Computer and Communication Engineering from [Manipal Institute Of Technology](https://www.manipal.edu/mit.html), I spent 3 years as a Software Development Engineer at [Sabre Corporation](https://www.sabre.com/), where I primarily worked with Spring Boot, GCP and CI/CD pipelines to power hotels, airlines and car rental platforms across the world.
+- After graduating with a B. Tech in Computer and Communication Engineering from [Manipal Institute Of Technology](https://www.manipal.edu/mit.html), I spent 3 years as a Software Development Engineer at [Sabre Corporation](https://www.sabre.com/), where I primarily worked with Spring Boot, GCP and CI/CD pipelines to power hotel, airline and car rental platforms across the world.
 
 - Outside of work, I enjoy playing the ukulele, reading manga, and coping with the emotional rollercoaster that is Manchester United. On most weekends you'll find me in the middle of a bushwalk or a coastal trail courtesy of Melbourne's absolute beast of a public transport network. [Plenty Gorge Park](https://www.parks.vic.gov.au/places-to-see/parks/plenty-gorge-parklands) is a personal favourite!
 
