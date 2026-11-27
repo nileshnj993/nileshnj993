@@ -8,7 +8,7 @@
 
 - Outside of work, I enjoy playing the ukulele, reading manga, and coping with the emotional rollercoaster that is Manchester United. On most weekends you'll find me in the middle of a bushwalk or a coastal trail courtesy of Melbourne's absolute beast of a public transport network. [Plenty Gorge Park](https://www.parks.vic.gov.au/places-to-see/parks/plenty-gorge-parklands) is a personal favourite!
 
-- 📄 **[My Resume](https://www.linkedin.com/in/nileshnj/overlay/1795769488836/single-media-viewer/?profileId=ACoAAChG-v0B9Z4uKlw0qgfwmVTG0wVmD9FaZK0)** 
+📄 **[My Resume](https://www.linkedin.com/in/nileshnj/overlay/1795769488836/single-media-viewer/?profileId=ACoAAChG-v0B9Z4uKlw0qgfwmVTG0wVmD9FaZK0)** 
 
 You can reach me at **nileshnj993@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/nileshnj)
 
